@@ -1,0 +1,7 @@
+{
+  "name": "VitaScan Mobile",
+  "description": "AI-powered Vitamin Analyzer connecting to Bluetooth color sensors for real-time blood strip analysis.",
+  "requestFramePermissions": [
+    "bluetooth"
+  ]
+}
